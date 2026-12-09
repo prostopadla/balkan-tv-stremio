@@ -1,1 +1,1 @@
-{"streams":[{"url":"https://stream8.cinerama.uz/1448/playlist.m3u8","name":"English TV","title":"KBS World","behaviorHints":{"notWebReady":true,"proxyHeaders":{"request":{"Referer":"https://cinerama.uz/"}}}}]}
+{"streams":[{"url":"http://31.148.48.15/KBS_World/index.m3u8","name":"English TV","title":"KBS World","behaviorHints":{"notWebReady":true}}]}
